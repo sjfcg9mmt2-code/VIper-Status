@@ -36,6 +36,10 @@ These are synthetic test results, not evidence of complete application compatibi
 
 No proprietary assets, shaders, keys, commercial executables or renderer downloads are hosted here. Upstream code and separately licensed data remain subject to their respective licences.
 
+## Development record
+
+The initial V7.0 BC7 correction and descriptor-lease test patch have now been committed to VIper's private development repository, together with a validation record. The full cumulative patch series is still being imported. No renderer binaries or source are published here.
+
 ## Tracking
 
 This is a private development project, not a ranked open-source entry. Inclusion in any third-party tracker is pending maintainer review.
